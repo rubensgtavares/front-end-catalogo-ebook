@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transforme Sua Vida - Ebook Exclusivo</title>
+    <meta
+      name="description"
+      content="Descubra o método revolucionário para alcançar seus objetivos com velocidade e facilidade."
+    />
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons (CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+            },
+            colors: {
+              brand: {
+                50: "#eff6ff",
+                100: "#dbeafe",
+                500: "#3b82f6",
+                600: "#2563eb",
+                700: "#1d4ed8",
+                900: "#1e3a8a",
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Carregar estilos externos com Tailwind (@apply) -->
+    <!-- 
+      Como estamos usando Tailwind via CDN (sem build step), o navegador não entende @apply em arquivos CSS externos.
+      Este script carrega o style.css e o injeta como um bloco de estilo Tailwind para que o motor do Tailwind possa processá-lo.
+    -->
+    <script>
+      fetch("style.css")
+        .then((response) => response.text())
+        .then((css) => {
+          const style = document.createElement("style");
+          style.type = "text/tailwindcss";
+          style.textContent = css;
+          document.head.appendChild(style);
+        });
+    </script>
+  </head>
+  <body class="bg-gray-50 text-gray-800 font-sans antialiased">
+    <!-- 1. Secção Hero -->
+    <section class="hero-section">
+      <div class="hero-bg-extended"></div>
+      <div class="max-w-7xl mx-auto relative">
+        <div
+          class="relative z-10 pb-8 bg-white sm:pb-16 md:pb-20 lg:max-w-2xl lg:w-full lg:pb-28 xl:pb-32"
+        >
+          <svg
+            class="hero-bg-shape"
+            fill="currentColor"
+            viewBox="0 0 100 100"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <polygon points="50,0 100,0 50,100 0,100" />
+          </svg>
+
+          <div class="relative pt-6 px-4 sm:px-6 lg:px-8">
+            <nav class="hero-nav" aria-label="Global">
+              <div
+                class="flex items-center flex-grow flex-shrink-0 lg:flex-grow-0"
+              >
+                <div class="flex items-center justify-between w-full md:w-auto">
+                  <a href="#">
+                    <span class="sr-only">Evera Tech</span>
+                    <span class="hero-logo-text">Logo</span>
+                  </a>
+                </div>
+              </div>
+            </nav>
+          </div>
+
+          <main class="hero-main">
+            <div class="hero-content">
+              <!-- TÍTULO EDITÁVEL -->
+              <h1 class="hero-title">
+                <span class="block xl:inline">Domine a Arte de</span>
+                <span class="block text-brand-600 xl:inline"
+                  >Criar Landing Pages</span
+                >
+              </h1>
+
+              <!-- TEXTO EDITÁVEL -->
+              <p class="hero-subtitle">
+                Aprenda o passo a passo definitivo para transformar visitantes
+                em clientes fiéis com velocidade e facilidade, mesmo sem saber
+                programar.
+              </p>
+
+              <div class="hero-cta-wrapper">
+                <div class="rounded-md shadow">
+                  <a href="#pricing" class="btn-primary"> Baixar agora </a>
+                </div>
+              </div>
+            </div>
+          </main>
+        </div>
+
+        <div class="hero-image-container">
+          <img
+            class="hero-image"
+            src="assets/images/book-mockup.png"
+            alt="Capa do Ebook"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Sumário -->
+    <section class="py-16 bg-gray-50">
+      <div class="wrapper my-12">
+        <div class="section-header-center">
+          <h2 class="section-label">O que está dentro</h2>
+          <p class="section-title">Conteúdo de Valor Inestimável</p>
+          <p class="section-description">
+            Descubra os segredos que os especialistas não contam. Este guia
+            prático vai direto ao ponto.
+          </p>
+        </div>
+
+        <div class="h-full gap-8 pt-12">
+          <dl class="feature-list">
+            <!-- Item 1 -->
+            <div class="feature-item">
+              <dt>
+                <div class="icon-box">
+                  <i data-lucide="brain" class="h-6 w-6"></i>
+                </div>
+                <p class="feature-title">Fundamentos da Conversão</p>
+              </dt>
+              <dd class="feature-description">
+                Entenda a psicologia por trás do clique e como guiar o usuário
+                até a compra.
+              </dd>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="feature-item">
+              <dt>
+                <div class="icon-box">
+                  <i data-lucide="layout" class="h-6 w-6"></i>
+                </div>
+                <p class="feature-title">Estrutura de Wireframes</p>
+              </dt>
+              <dd class="feature-description">
+                Modelos validados de alta performance prontos para copiar e
+                colar.
+              </dd>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="feature-item">
+              <dt>
+                <div class="icon-box">
+                  <i data-lucide="pen-tool" class="h-6 w-6"></i>
+                </div>
+                <p class="feature-title">Copywriting Magnético</p>
+              </dt>
+              <dd class="feature-description">
+                Palavras que vendem. Aprenda a escrever textos que conectam e
+                convertem.
+              </dd>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="feature-item">
+              <dt>
+                <div class="icon-box">
+                  <i data-lucide="rocket" class="h-6 w-6"></i>
+                </div>
+                <p class="feature-title">Otimização e Vendas</p>
+              </dt>
+              <dd class="feature-description">
+                Técnicas de SEO e performance para garantir que sua página seja
+                encontrada e carregue rápido.
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. O Autor -->
+    <section class="author-section">
+      <div class="wrapper relative">
+        <div class="author-grid">
+          <div class="relative">
+            <h3 class="author-heading">Conheça o Autor</h3>
+            <p class="author-bio">
+              João Silva é um especialista em marketing digital com mais de 10
+              anos de experiência. Já ajudou centenas de empresas a
+              multiplicarem seus resultados através de landing pages otimizadas.
+            </p>
+
+            <dl class="author-stats-list">
+              <div class="relative">
+                <dt>
+                  <div class="icon-box">
+                    <i data-lucide="award" class="h-6 w-6"></i>
+                  </div>
+                  <p class="feature-title">Autoridade Comprovada</p>
+                </dt>
+                <dd class="feature-description">
+                  Mais de 50.000 alunos impactados e R$ 10M em vendas geradas.
+                </dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="author-image-container" aria-hidden="true">
+            <img
+              class="author-image"
+              width="490"
+              src="assets/images/author.png"
+              alt="Foto do Autor"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Benefícios por Tópico -->
+    <section class="benefits-section">
+      <div class="wrapper">
+        <div class="text-center">
+          <h2 class="section-label">Benefícios</h2>
+          <p class="section-title">O que você vai aprender</p>
+        </div>
+
+        <div class="mt-10">
+          <div class="benefits-grid">
+            <div class="benefit-card-wrapper">
+              <div class="card-benefit">
+                <div class="benefit-card-inner">
+                  <div>
+                    <span class="benefit-icon-wrapper">
+                      <i data-lucide="zap" class="h-6 w-6 text-white"></i>
+                    </span>
+                  </div>
+                  <h3 class="benefit-title">Leitura Rápida</h3>
+                  <p class="benefit-description">
+                    Conteúdo direto e sem enrolação para aplicar hoje mesmo.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="benefit-card-wrapper">
+              <div class="card-benefit">
+                <div class="benefit-card-inner">
+                  <div>
+                    <span class="benefit-icon-wrapper">
+                      <i data-lucide="copy" class="h-6 w-6 text-white"></i>
+                    </span>
+                  </div>
+                  <h3 class="benefit-title">Templates Prontos</h3>
+                  <p class="benefit-description">
+                    Economize horas de trabalho com nossos modelos editáveis.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="benefit-card-wrapper">
+              <div class="card-benefit">
+                <div class="benefit-card-inner">
+                  <div>
+                    <span class="benefit-icon-wrapper">
+                      <i
+                        data-lucide="trending-up"
+                        class="h-6 w-6 text-white"
+                      ></i>
+                    </span>
+                  </div>
+                  <h3 class="benefit-title">Resultados Imediatos</h3>
+                  <p class="benefit-description">
+                    Veja o aumento na conversão logo nas primeiras semanas.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Prova Social -->
+    <section class="testimonials-section">
+      <div class="wrapper">
+        <h2 class="testimonials-title">O que dizem nossos leitores</h2>
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <div class="card-testimonial">
+            <div class="testimonial-header">
+              <img
+                class="testimonial-avatar"
+                src="assets/images/user-placeholder.svg"
+                alt="Avatar"
+              />
+              <div class="testimonial-info">
+                <h4 class="testimonial-name">Ana Souza</h4>
+                <div class="testimonial-stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "Incrível! Mudei minha página de vendas seguindo o guia e as
+              conversões dobraram em uma semana."
+            </p>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="card-testimonial">
+            <div class="testimonial-header">
+              <img
+                class="testimonial-avatar"
+                src="assets/images/user-placeholder.svg"
+                alt="Avatar"
+              />
+              <div class="testimonial-info">
+                <h4 class="testimonial-name">Carlos Pereira</h4>
+                <div class="testimonial-stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "Conteúdo muito prático e direto ao ponto. Vale cada centavo
+              investido."
+            </p>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="card-testimonial">
+            <div class="testimonial-header">
+              <img
+                class="testimonial-avatar"
+                src="assets/images/user-placeholder.svg"
+                alt="Avatar"
+              />
+              <div class="testimonial-info">
+                <h4 class="testimonial-name">Mariana Costa</h4>
+                <div class="testimonial-stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "A didática do autor é excelente. Recomendo para todos que querem
+              começar no digital."
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Preço e CTA Final -->
+    <section id="pricing" class="pricing-section">
+      <div class="wrapper text-center">
+        <h2 class="pricing-header-title">Comece sua transformação hoje</h2>
+        <p class="pricing-header-subtitle">
+          Acesso imediato a todo o conteúdo e bônus exclusivos.
+        </p>
+
+        <div class="pricing-card-wrapper">
+          <div class="pricing-card">
+            <div class="pricing-card-header">
+              <div class="flex justify-center">
+                <span class="pricing-badge">Oferta Limitada</span>
+              </div>
+              <div class="pricing-price-container">
+                <span class="pricing-currency">R$</span>
+                47
+                <span class="pricing-cents">,90</span>
+              </div>
+              <p class="pricing-period">Pagamento único. Acesso vitalício.</p>
+            </div>
+            <div class="pricing-card-body">
+              <ul class="pricing-features-list">
+                <li class="pricing-feature-item">
+                  <div class="pricing-feature-icon">
+                    <i data-lucide="check" class="h-6 w-6 text-green-500"></i>
+                  </div>
+                  <p class="pricing-feature-text">Ebook Completo em PDF</p>
+                </li>
+                <li class="pricing-feature-item">
+                  <div class="pricing-feature-icon">
+                    <i data-lucide="check" class="h-6 w-6 text-green-500"></i>
+                  </div>
+                  <p class="pricing-feature-text">Checklists de Verificação</p>
+                </li>
+                <li class="pricing-feature-item">
+                  <div class="pricing-feature-icon">
+                    <i data-lucide="check" class="h-6 w-6 text-green-500"></i>
+                  </div>
+                  <p class="pricing-feature-text">Suporte por Email</p>
+                </li>
+              </ul>
+              <div class="mt-8 rounded-md shadow">
+                <button id="modal-btn" class="btn-primary">
+                  Sim, Quero Meu Ebook
+                </button>
+              </div>
+              <dialog
+                class="bg-white rounded-md max-w-lg w-full overflow-hidden"
+              >
+                <form action="" class="p-6">
+                  <h1
+                    class="text-2xl font-bold text-brand-500 text-center mb-6"
+                  >
+                    Dados para o Pagamento
+                  </h1>
+
+                  <label for="name" class="form-group">
+                    <span class="form-label">Nome Completo</span>
+                    <input type="text" class="form-input" required />
+                  </label>
+
+                  <label for="email" class="form-group">
+                    <span class="form-label">Seu e-mail</span>
+                    <input type="email" class="form-input" required />
+                  </label>
+
+                  <label for="email_confirm" class="form-group">
+                    <span class="form-label">Confirme seu e-mail</span>
+                    <input type="email" class="form-input" required />
+                  </label>
+
+                  <label for="telefone" class="form-group">
+                    <span class="form-label">Telefone</span>
+                    <input
+                      type="tel"
+                      placeholder="(XX) XXXXX-XXXX"
+                      class="form-input"
+                      required
+                    />
+                  </label>
+                </form>
+                <div class="px-6 pb-6">
+                  <button id="close-modal-btn" class="btn-secondary w-full">
+                    Enviar
+                  </button>
+                </div>
+              </dialog>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-bg">
+      <div class="footer-container">
+        <div class="footer-content">
+          <p class="footer-text">
+            &copy; 2026 Évera Tech. Todos os direitos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Script principal -->
+    <script src="script.js"></script>
+    <!-- Script para renderizar os ícones do Lucide -->
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>

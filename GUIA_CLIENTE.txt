@@ -1,0 +1,54 @@
+GUIA DO CLIENTE - LANDING PAGE ÉVERA TECH
+==========================================
+
+Este guia explica como personalizar e publicar a sua nova Landing Page.
+
+1. ESTRUTURA DOS ARQUIVOS
+-------------------------
+- index.html: O arquivo principal com todo o conteúdo e estrutura.
+- style.css: Arquivo de estilos (onde estão definidas as cores, fontes e classes encapsuladas).
+- script.js: Arquivo de funcionalidades (animações, rolagem suave).
+- assets/images/: Pasta onde ficam as imagens.
+
+2. COMO ALTERAR O TEXTO (COPY)
+------------------------------
+Para alterar os textos, você deve editar o arquivo 'index.html'.
+Você pode usar qualquer editor de texto (Bloco de Notas, VS Code, Sublime Text).
+
+DICA: O código foi otimizado para facilitar a leitura. As classes de estilo longas foram movidas para 'style.css' e substituídas por nomes simples como 'hero-title', 'btn-primary', etc. Isso deixa o texto do seu site muito mais visível e fácil de encontrar.
+
+- Abra o arquivo 'index.html'.
+- Procure pelo texto que deseja alterar.
+  Exemplo: Para mudar o título "Domine a Arte de Criar Landing Pages", pressione CTRL+F e busque por esta frase.
+- Substitua o texto entre as tags. Mantenha as tags (como <h1>, <span>, <p>) intactas.
+
+3. COMO SUBSTITUIR AS IMAGENS
+-----------------------------
+As imagens estão na pasta 'assets/images/'.
+
+Para substituir uma imagem:
+1. Prepare sua nova imagem.
+2. Nomeie-a com o mesmo nome da imagem original (ex: 'book-mockup.svg' ou altere para .png/.jpg).
+   - Se alterar o formato (de .svg para .jpg), você deve ir no 'index.html' e atualizar o nome do arquivo na tag <img> correspondente.
+     Exemplo: de src="assets/images/book-mockup.svg" para src="assets/images/meu-ebook.jpg".
+
+Tamanhos Sugeridos:
+- Capa do Livro (Hero): 800x1000px (Vertical) ou formato 3D com fundo transparente.
+- Foto do Autor: 500x500px (Quadrada ou Redonda).
+- Ícones/Avatares: 100x100px.
+
+4. COMO PUBLICAR (NETLIFY)
+--------------------------
+Esta pasta está pronta para o Netlify.
+
+1. Acesse https://app.netlify.com/drop
+2. Arraste a pasta inteira do projeto ("landing-page-evera") para a área indicada na tela.
+3. Aguarde alguns segundos e seu site estará online!
+
+OBSERVAÇÃO TÉCNICA
+------------------
+Este projeto utiliza Tailwind CSS via CDN para facilitar a edição rápida sem necessidade de instalação de ferramentas complexas (Node.js). 
+O carregamento é otimizado, mas para projetos de escala global, recomenda-se uma etapa de "build" (compilação) do CSS.
+
+Sucesso nas vendas!
+Equipe Évera Tech
